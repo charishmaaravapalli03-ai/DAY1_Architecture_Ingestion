@@ -1,0 +1,6 @@
+azure-functions
+azure-servicebus
+azure-storage-blob
+requests
+python-dotenv
+logging
